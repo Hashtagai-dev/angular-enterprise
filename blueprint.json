@@ -1,0 +1,22 @@
+{
+  "name": "angular-enterprise",
+  "version": "0.1.0",
+  "entry": "README.md",
+  "kind": "frontend",
+  "description": "Large-scale Angular app: standalone components, feature structure with enforced boundaries, signal stores, typed API layer, interceptors, typed forms, design system, SSR, accessibility, i18n and tests",
+  "layers": [
+    "frontend",
+    "api",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular 19+",
+    "Signals",
+    "NgRx SignalStore (optional)",
+    "Nx (optional)"
+  ],
+  "reference": "Patterns from angular/angular (style guide), nrwl/nx, ngrx/platform, angular/components, gothinkster/angular-realworld-example-app (no code copied)",
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)"
+}
